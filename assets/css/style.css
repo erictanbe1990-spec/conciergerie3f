@@ -203,3 +203,4 @@ img{max-width:100%;height:auto;display:block}picture{display:contents}
 .sim-note{font-size:.78rem;color:var(--muted);margin:0}
 .sim-cta{align-self:flex-start}
 #leadForm{scroll-margin-top:90px}
+@media(min-width:981px){.nav-links{gap:16px}.nav-links a{font-size:.88rem}}
