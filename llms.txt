@@ -22,6 +22,7 @@
 ## Pages principales
 
 - [Accueil et estimation gratuite](https://conciergerie3f.com/): présentation, offre, avis, FAQ et formulaire d'estimation des revenus
+- [Tarifs : 18 % HT tout compris](https://conciergerie3f.com/tarifs.html): commission de 18 % HT par réservation, dégressive aux nuitées ; ménage et linge payés par le voyageur ; ce qui est inclus, exemple chiffré et FAQ prix
 - [Conciergerie Airbnb à Saint-Louis](https://conciergerie3f.com/saint-louis.html): notre ville principale, fondateurs et résultats
 - [Huningue](https://conciergerie3f.com/huningue.html)
 - [Village-Neuf](https://conciergerie3f.com/village-neuf.html)
